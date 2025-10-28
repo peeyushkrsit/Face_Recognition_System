@@ -1,0 +1,119 @@
+{
+ "actions": [],
+ "creation": "2024-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "issingle": 1,
+ "field_order": [
+  "recognition_settings",
+  "confidence_threshold",
+  "column_break_3",
+  "enable_face_attendance",
+  "allow_duplicate_checkin",
+  "section_break_5",
+  "min_time_between_logs",
+  "column_break_7",
+  "auto_create_attendance",
+  "section_break_9",
+  "image_quality_check",
+  "column_break_11",
+  "log_retention_days"
+ ],
+ "fields": [
+  {
+   "fieldname": "recognition_settings",
+   "fieldtype": "Section Break",
+   "label": "Recognition Settings"
+  },
+  {
+   "default": "60",
+   "description": "Minimum confidence level for face recognition (0-100)",
+   "fieldname": "confidence_threshold",
+   "fieldtype": "Percent",
+   "label": "Confidence Threshold"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_face_attendance",
+   "fieldtype": "Check",
+   "label": "Enable Face Attendance"
+  },
+  {
+   "default": "0",
+   "description": "Allow multiple check-ins without check-out",
+   "fieldname": "allow_duplicate_checkin",
+   "fieldtype": "Check",
+   "label": "Allow Duplicate Check-in"
+  },
+  {
+   "fieldname": "section_break_5",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "60",
+   "description": "Minimum minutes between consecutive logs",
+   "fieldname": "min_time_between_logs",
+   "fieldtype": "Int",
+   "label": "Min Time Between Logs (Minutes)"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "auto_create_attendance",
+   "fieldtype": "Check",
+   "label": "Auto Create Attendance"
+  },
+  {
+   "fieldname": "section_break_9",
+   "fieldtype": "Section Break",
+   "label": "Image Settings"
+  },
+  {
+   "default": "1",
+   "description": "Verify image quality before processing",
+   "fieldname": "image_quality_check",
+   "fieldtype": "Check",
+   "label": "Enable Image Quality Check"
+  },
+  {
+   "fieldname": "column_break_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "90",
+   "description": "Days to retain face attendance logs",
+   "fieldname": "log_retention_days",
+   "fieldtype": "Int",
+   "label": "Log Retention Days"
+  }
+ ],
+ "links": [],
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Face Recognition Attendance",
+ "name": "Face Attendance Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "HR Manager",
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC"
+}
